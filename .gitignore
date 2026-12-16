@@ -1,0 +1,8 @@
+# Arquivos do SQL Server e do Windows que não vão para o GitHub
+*.bak
+*.mdf
+*.ldf
+*.trn
+Thumbs.db
+desktop.ini
+.vs/
